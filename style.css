@@ -1,0 +1,150 @@
+
+
+
+
+
+
+/* début style index.html */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: poppins, sans-serif;
+}
+
+body {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+header {
+  background-color: grey;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+nav a:hover {
+  text-decoration: none;
+  color: rgb(204, 204, 204);
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.product {
+  background-color: white;
+  padding: 15px;
+  border-radius: 5px;
+  text-align: center;
+}
+button {
+  color: grey;
+  background-color: rgb(204, 204, 204);
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* <!--fin du style pour le index html-- >
+ <!--style de la fiche produit-- > */
+
+
+
+
+
+.fiche-produit{
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.colonne-gauche {
+  width: 50%;
+}
+
+.colonne-gauche img {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.colonne-gauche img:first-child{
+  width: 350px;
+  height: auto;
+  border-radius: 5px;
+}
+
+
+.colonne-gauche img:nth-child(n+2) {
+  width: 90px;
+  display: inline-block;
+  margin-right: 10px;
+  margin-top: 10px;
+}
+
+.colonne-droite {
+  width: 50%;
+}
+
+.colonne-droite p{
+  line-height: 1.5;
+}
+
+
+.colonne-droite p:first-child {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.colonne-droite p:nth-child(2) {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.colonne-droite p:nth-child(3) {
+font-size:20px;
+font-weight:bold;
+color:#333;
+margin-bottom:15px;
+
+}
+
+
+
+
+.colonne-droite button {
+  background-color: #3b7cff;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor:pointer;
+
+}
+
+.colonne-droite button hover {
+  background-color: #2d63cc;
+}
